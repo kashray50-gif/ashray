@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Locked Message</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    font-family: Arial, sans-serif;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    width:330px;
+    padding:35px 25px;
+    border-radius:25px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+.lock{
+    font-size:60px;
+}
+
+input{
+    margin-top:15px;
+    padding:10px;
+    width:80%;
+    border:none;
+    border-radius:20px;
+    text-align:center;
+    font-size:15px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+}
+
+.message{
+    display:none;
+    margin-top:20px;
+    line-height:1.7;
+}
+
+.hint{
+    margin-top:10px;
+    font-size:13px;
+    opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="lock">🔒</div>
+    <h2>Private Message</h2>
+
+    <input type="password" id="password" placeholder="Enter password">
+    <br>
+    <button onclick="unlock()">Unlock</button>
+
+    <div class="hint">
+        Hint: THE DATE YOU PROPOSED ME WITH "/"  EXAMPLE:1/1/2025❤️
+    </div>
+
+    <div class="message" id="secret">
+        Sorry Achuuu… 💔<br><br>
+
+        Please unblock me…<br>
+        Please don’t unfollow me…<br>
+        I won’t repeat this mistake again.<br>
+        Please mathadu with me…<br><br>
+
+        I never wanted to hurt you.<br>
+        You mean a lot to me.<br>
+        I’m trying to become better.<br>
+        nanu innu madudilaa pleaseee<br>
+        i'm soooo soerryyyyyy<br>
+        achuu babhyyyyyyyyyyy<br>
+        I lovee youuuuuu<br><br>
+   </div>
+</div>
+
+<script>
+function unlock(){
+    var pass = document.getElementById("password").value;
+    if(pass.toLowerCase() === "4/12/2025"){
+        document.getElementById("secret").style.display = "block";
+    }else{
+        alert("Wrong password 💔");
+    }
+}
+</script>
+
+</body>
+</html>
